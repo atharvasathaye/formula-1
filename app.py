@@ -8,8 +8,8 @@ import streamlit as st
 from src.features import build_race_table, load_results
 from src.train_model import MIN_TRAIN_RACES, predict_race, summary, walk_forward
 
-st.set_page_config(page_title="F1 Race Explorer & Winner Predictor", layout="wide")
-st.title("🏁 F1 Race Data Explorer & Winner Predictor")
+st.set_page_config(page_title="F1 Race Explorer and Winner Predictor", layout="wide")
+st.title("F1 Race Data Explorer and Winner Predictor")
 st.markdown("See pre-race win probabilities for each driver, and explore lap data.")
 st.markdown("---")
 
@@ -31,14 +31,14 @@ if table.empty and not lap_files:
     st.warning("No race data found. Run `python main.py` to fetch it.")
     st.stop()
 
-st.markdown("### 🤖 Pre-race win probabilities")
+st.markdown("### Pre-race win probabilities")
 if table.empty:
     st.info("No race results saved yet. Run `python main.py` to fetch them.")
 else:
     race_list = (table[["RaceKey", "Year", "Round", "EventName"]].drop_duplicates()
                  .sort_values("RaceKey", ascending=False))
     names = {r.RaceKey: f"{r.Year} R{r.Round:02d} {r.EventName}" for r in race_list.itertuples()}
-    key = st.selectbox("🏁 Choose a race:", list(names), format_func=names.get)
+    key = st.selectbox("Choose a race:", list(names), format_func=names.get)
     scored = predict_race(table, key)
     if scored is None:
         st.info(f"The model needs at least {MIN_TRAIN_RACES} earlier races with results, "
@@ -59,14 +59,14 @@ else:
         c3.metric("Pole sitter won", f"{s['pole_won']:.0%}")
 
 st.markdown("---")
-st.markdown("### 📊 Lap data")
+st.markdown("### Lap data")
 if not lap_files:
     st.info("No lap timing saved. Lap data needs an F1 account; see the README.")
     st.stop()
 
 labels = {f: os.path.basename(f)[:-4].replace("_fastf1", "").replace("_", " ").title()
           for f in lap_files}
-selected = st.selectbox("📂 Choose a race file:", lap_files[::-1], format_func=labels.get)
+selected = st.selectbox("Choose a race file:", lap_files[::-1], format_func=labels.get)
 laps = pd.read_csv(selected)
 st.dataframe(laps.head())
 

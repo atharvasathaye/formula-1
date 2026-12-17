@@ -46,14 +46,14 @@ def fetch_laps(year: int, round_number: int, event_name: str) -> bool:
         session.load(laps=True, telemetry=False, weather=False, messages=True)
         laps = session.laps
     except Exception as exc:  # login refused, data not published, rate limit
-        print(f"⚠ {year} R{round_number:02d} {event_name}: no lap timing ({exc})")
+        print(f"Skipped {year} R{round_number:02d} {event_name}: no lap timing ({exc})")
         return False
     if laps is None or laps.empty:
-        print(f"⚠ {year} R{round_number:02d} {event_name}: no lap timing")
+        print(f"Skipped {year} R{round_number:02d} {event_name}: no lap timing")
         return False
     os.makedirs(os.path.dirname(laps_path), exist_ok=True)
     laps.reset_index(drop=True).to_csv(laps_path, index=False)
-    print(f"✔ {year} R{round_number:02d} {event_name}: {len(laps)} laps")
+    print(f"Loaded {year} R{round_number:02d} {event_name}: {len(laps)} laps")
     return True
 
 
@@ -100,7 +100,7 @@ def fetch_season(year: int, force: bool = False) -> int:
         os.makedirs(os.path.dirname(results_path), exist_ok=True)
         race.to_csv(results_path, index=False)
     n_races = results["Round"].nunique()
-    print(f"✔ {year}: results for {n_races} races")
+    print(f"Loaded {year}: results for {n_races} races")
 
     if os.environ.get("F1_USERNAME"):
         for (rnd, name), _ in results.groupby(["Round", "EventName"], sort=True):
