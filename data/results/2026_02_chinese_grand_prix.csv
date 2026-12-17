@@ -1,0 +1,23 @@
+Year,Round,EventName,DriverNumber,Abbreviation,FullName,TeamName,Position,ClassifiedPosition,GridPosition,Status,Points,Laps
+2026,2,Chinese Grand Prix,12,ANT,Andrea Kimi Antonelli,Mercedes,1,1,1,Finished,25.0,56
+2026,2,Chinese Grand Prix,63,RUS,George Russell,Mercedes,2,2,2,Finished,18.0,56
+2026,2,Chinese Grand Prix,44,HAM,Lewis Hamilton,Ferrari,3,3,3,Finished,15.0,56
+2026,2,Chinese Grand Prix,16,LEC,Charles Leclerc,Ferrari,4,4,4,Finished,12.0,56
+2026,2,Chinese Grand Prix,87,BEA,Oliver Bearman,Haas F1 Team,5,5,10,Finished,10.0,56
+2026,2,Chinese Grand Prix,10,GAS,Pierre Gasly,Alpine F1 Team,6,6,7,Finished,8.0,56
+2026,2,Chinese Grand Prix,30,LAW,Liam Lawson,RB F1 Team,7,7,14,Finished,6.0,56
+2026,2,Chinese Grand Prix,6,HAD,Isack Hadjar,Red Bull,8,8,9,Finished,4.0,56
+2026,2,Chinese Grand Prix,55,SAI,Carlos Sainz,Williams,9,9,17,Lapped,2.0,55
+2026,2,Chinese Grand Prix,43,COL,Franco Colapinto,Alpine F1 Team,10,10,12,Lapped,1.0,55
+2026,2,Chinese Grand Prix,27,HUL,Nico Hülkenberg,Audi,11,11,11,Lapped,0.0,55
+2026,2,Chinese Grand Prix,41,LIN,Arvid Lindblad,RB F1 Team,12,12,15,Lapped,0.0,55
+2026,2,Chinese Grand Prix,77,BOT,Valtteri Bottas,Cadillac F1 Team,13,13,19,Lapped,0.0,55
+2026,2,Chinese Grand Prix,31,OCO,Esteban Ocon,Haas F1 Team,14,14,13,Lapped,0.0,55
+2026,2,Chinese Grand Prix,11,PER,Sergio Pérez,Cadillac F1 Team,15,15,21,Lapped,0.0,55
+2026,2,Chinese Grand Prix,3,VER,Max Verstappen,Red Bull,16,R,8,Retired,0.0,45
+2026,2,Chinese Grand Prix,14,ALO,Fernando Alonso,Aston Martin,17,R,18,Retired,0.0,32
+2026,2,Chinese Grand Prix,18,STR,Lance Stroll,Aston Martin,18,R,20,Retired,0.0,9
+2026,2,Chinese Grand Prix,81,PIA,Oscar Piastri,McLaren,19,W,5,Did not start,0.0,0
+2026,2,Chinese Grand Prix,1,NOR,Lando Norris,McLaren,20,W,6,Did not start,0.0,0
+2026,2,Chinese Grand Prix,5,BOR,Gabriel Bortoleto,Audi,21,W,16,Did not start,0.0,0
+2026,2,Chinese Grand Prix,23,ALB,Alexander Albon,Williams,22,W,22,Did not start,0.0,0

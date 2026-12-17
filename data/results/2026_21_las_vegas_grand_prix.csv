@@ -1,0 +1,23 @@
+Year,Round,EventName,DriverNumber,Abbreviation,FullName,TeamName,Position,ClassifiedPosition,GridPosition,Status,Points,Laps
+2026,21,Las Vegas Grand Prix,3,VER,Max Verstappen,Red Bull,1,1,1,Finished,25.0,50
+2026,21,Las Vegas Grand Prix,1,NOR,Lando Norris,McLaren,2,2,3,Finished,18.0,50
+2026,21,Las Vegas Grand Prix,81,PIA,Oscar Piastri,McLaren,3,3,17,Finished,15.0,50
+2026,21,Las Vegas Grand Prix,12,ANT,Andrea Kimi Antonelli,Mercedes,4,4,6,Finished,12.0,50
+2026,21,Las Vegas Grand Prix,10,GAS,Pierre Gasly,Alpine F1 Team,5,5,8,Finished,10.0,50
+2026,21,Las Vegas Grand Prix,43,COL,Franco Colapinto,Alpine F1 Team,6,6,9,Finished,8.0,50
+2026,21,Las Vegas Grand Prix,44,HAM,Lewis Hamilton,Ferrari,7,7,11,Finished,6.0,50
+2026,21,Las Vegas Grand Prix,55,SAI,Carlos Sainz,Williams,8,8,20,Finished,4.0,50
+2026,21,Las Vegas Grand Prix,63,RUS,George Russell,Mercedes,9,9,2,Finished,2.0,50
+2026,21,Las Vegas Grand Prix,16,LEC,Charles Leclerc,Ferrari,10,10,10,Finished,1.0,50
+2026,21,Las Vegas Grand Prix,27,HUL,Nico Hülkenberg,Audi,11,11,12,Finished,0.0,50
+2026,21,Las Vegas Grand Prix,5,BOR,Gabriel Bortoleto,Audi,12,12,13,Finished,0.0,50
+2026,21,Las Vegas Grand Prix,87,BEA,Oliver Bearman,Haas F1 Team,13,13,22,Finished,0.0,50
+2026,21,Las Vegas Grand Prix,30,LAW,Liam Lawson,RB F1 Team,14,14,7,Finished,0.0,50
+2026,21,Las Vegas Grand Prix,6,HAD,Isack Hadjar,Red Bull,15,15,4,Finished,0.0,50
+2026,21,Las Vegas Grand Prix,51,CAM,Rafael Camara,Haas F1 Team,16,16,15,Finished,0.0,50
+2026,21,Las Vegas Grand Prix,18,STR,Lance Stroll,Aston Martin,17,17,21,Finished,0.0,50
+2026,21,Las Vegas Grand Prix,77,BOT,Valtteri Bottas,Cadillac F1 Team,18,18,19,Finished,0.0,50
+2026,21,Las Vegas Grand Prix,14,ALO,Fernando Alonso,Aston Martin,19,19,18,Retired,0.0,49
+2026,21,Las Vegas Grand Prix,41,LIN,Arvid Lindblad,RB F1 Team,20,R,5,Retired,0.0,19
+2026,21,Las Vegas Grand Prix,11,PER,Sergio Pérez,Cadillac F1 Team,21,R,16,Retired,0.0,17
+2026,21,Las Vegas Grand Prix,23,ALB,Alexander Albon,Williams,22,W,14,Did not start,0.0,0

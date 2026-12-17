@@ -1,0 +1,23 @@
+Year,Round,EventName,DriverNumber,Abbreviation,FullName,TeamName,Position,ClassifiedPosition,GridPosition,Status,Points,Laps
+2026,22,Qatar Grand Prix,12,ANT,Andrea Kimi Antonelli,Mercedes,1,1,2,Finished,25.0,57
+2026,22,Qatar Grand Prix,63,RUS,George Russell,Mercedes,2,2,1,Finished,18.0,57
+2026,22,Qatar Grand Prix,81,PIA,Oscar Piastri,McLaren,3,3,4,Finished,15.0,57
+2026,22,Qatar Grand Prix,3,VER,Max Verstappen,Red Bull,4,4,6,Finished,12.0,57
+2026,22,Qatar Grand Prix,1,NOR,Lando Norris,McLaren,5,5,3,Finished,10.0,57
+2026,22,Qatar Grand Prix,44,HAM,Lewis Hamilton,Ferrari,6,6,9,Finished,8.0,57
+2026,22,Qatar Grand Prix,16,LEC,Charles Leclerc,Ferrari,7,7,7,Finished,6.0,57
+2026,22,Qatar Grand Prix,6,HAD,Isack Hadjar,Red Bull,8,8,5,Finished,4.0,57
+2026,22,Qatar Grand Prix,30,LAW,Liam Lawson,RB F1 Team,9,9,10,Lapped,2.0,56
+2026,22,Qatar Grand Prix,5,BOR,Gabriel Bortoleto,Audi,10,10,13,Lapped,1.0,56
+2026,22,Qatar Grand Prix,87,BEA,Oliver Bearman,Haas F1 Team,11,11,11,Lapped,0.0,56
+2026,22,Qatar Grand Prix,27,HUL,Nico Hülkenberg,Audi,12,12,15,Lapped,0.0,56
+2026,22,Qatar Grand Prix,43,COL,Franco Colapinto,Alpine F1 Team,13,13,14,Lapped,0.0,56
+2026,22,Qatar Grand Prix,10,GAS,Pierre Gasly,Alpine F1 Team,14,14,12,Lapped,0.0,56
+2026,22,Qatar Grand Prix,55,SAI,Carlos Sainz,Williams,15,15,16,Lapped,0.0,56
+2026,22,Qatar Grand Prix,51,CAM,Rafael Camara,Haas F1 Team,16,16,18,Lapped,0.0,56
+2026,22,Qatar Grand Prix,23,ALB,Alexander Albon,Williams,17,17,17,Lapped,0.0,55
+2026,22,Qatar Grand Prix,11,PER,Sergio Pérez,Cadillac F1 Team,18,18,22,Lapped,0.0,55
+2026,22,Qatar Grand Prix,77,BOT,Valtteri Bottas,Cadillac F1 Team,19,19,21,Lapped,0.0,54
+2026,22,Qatar Grand Prix,14,ALO,Fernando Alonso,Aston Martin,20,R,19,Retired,0.0,34
+2026,22,Qatar Grand Prix,18,STR,Lance Stroll,Aston Martin,21,R,20,Retired,0.0,25
+2026,22,Qatar Grand Prix,41,LIN,Arvid Lindblad,RB F1 Team,22,R,8,Retired,0.0,12

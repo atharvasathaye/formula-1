@@ -1,0 +1,23 @@
+Year,Round,EventName,DriverNumber,Abbreviation,FullName,TeamName,Position,ClassifiedPosition,GridPosition,Status,Points,Laps
+2026,8,Austrian Grand Prix,63,RUS,George Russell,Mercedes,1,1,1,Finished,25.0,71
+2026,8,Austrian Grand Prix,3,VER,Max Verstappen,Red Bull,2,2,5,Finished,18.0,71
+2026,8,Austrian Grand Prix,12,ANT,Andrea Kimi Antonelli,Mercedes,3,3,4,Finished,15.0,71
+2026,8,Austrian Grand Prix,81,PIA,Oscar Piastri,McLaren,4,4,7,Finished,12.0,71
+2026,8,Austrian Grand Prix,44,HAM,Lewis Hamilton,Ferrari,5,5,3,Finished,10.0,71
+2026,8,Austrian Grand Prix,6,HAD,Isack Hadjar,Red Bull,6,6,8,Finished,8.0,71
+2026,8,Austrian Grand Prix,1,NOR,Lando Norris,McLaren,7,7,6,Finished,6.0,71
+2026,8,Austrian Grand Prix,16,LEC,Charles Leclerc,Ferrari,8,8,2,Finished,4.0,71
+2026,8,Austrian Grand Prix,30,LAW,Liam Lawson,RB F1 Team,9,9,9,Lapped,2.0,70
+2026,8,Austrian Grand Prix,41,LIN,Arvid Lindblad,RB F1 Team,10,10,10,Lapped,1.0,70
+2026,8,Austrian Grand Prix,5,BOR,Gabriel Bortoleto,Audi,11,11,12,Lapped,0.0,70
+2026,8,Austrian Grand Prix,27,HUL,Nico Hülkenberg,Audi,12,12,14,Lapped,0.0,70
+2026,8,Austrian Grand Prix,10,GAS,Pierre Gasly,Alpine F1 Team,13,13,11,Lapped,0.0,70
+2026,8,Austrian Grand Prix,87,BEA,Oliver Bearman,Haas F1 Team,14,14,13,Lapped,0.0,70
+2026,8,Austrian Grand Prix,43,COL,Franco Colapinto,Alpine F1 Team,15,15,16,Lapped,0.0,70
+2026,8,Austrian Grand Prix,31,OCO,Esteban Ocon,Haas F1 Team,16,16,15,Lapped,0.0,69
+2026,8,Austrian Grand Prix,23,ALB,Alexander Albon,Williams,17,17,18,Lapped,0.0,69
+2026,8,Austrian Grand Prix,14,ALO,Fernando Alonso,Aston Martin,18,18,21,Lapped,0.0,68
+2026,8,Austrian Grand Prix,18,STR,Lance Stroll,Aston Martin,19,R,22,Retired,0.0,45
+2026,8,Austrian Grand Prix,55,SAI,Carlos Sainz,Williams,20,R,17,Retired,0.0,23
+2026,8,Austrian Grand Prix,11,PER,Sergio Pérez,Cadillac F1 Team,21,R,19,Retired,0.0,4
+2026,8,Austrian Grand Prix,77,BOT,Valtteri Bottas,Cadillac F1 Team,22,R,20,Retired,0.0,2

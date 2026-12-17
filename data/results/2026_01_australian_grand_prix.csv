@@ -1,0 +1,23 @@
+Year,Round,EventName,DriverNumber,Abbreviation,FullName,TeamName,Position,ClassifiedPosition,GridPosition,Status,Points,Laps
+2026,1,Australian Grand Prix,63,RUS,George Russell,Mercedes,1,1,1,Finished,25.0,58
+2026,1,Australian Grand Prix,12,ANT,Andrea Kimi Antonelli,Mercedes,2,2,2,Finished,18.0,58
+2026,1,Australian Grand Prix,16,LEC,Charles Leclerc,Ferrari,3,3,4,Finished,15.0,58
+2026,1,Australian Grand Prix,44,HAM,Lewis Hamilton,Ferrari,4,4,7,Finished,12.0,58
+2026,1,Australian Grand Prix,1,NOR,Lando Norris,McLaren,5,5,6,Finished,10.0,58
+2026,1,Australian Grand Prix,3,VER,Max Verstappen,Red Bull,6,6,20,Finished,8.0,58
+2026,1,Australian Grand Prix,87,BEA,Oliver Bearman,Haas F1 Team,7,7,12,Lapped,6.0,57
+2026,1,Australian Grand Prix,41,LIN,Arvid Lindblad,RB F1 Team,8,8,9,Lapped,4.0,57
+2026,1,Australian Grand Prix,5,BOR,Gabriel Bortoleto,Audi,9,9,10,Lapped,2.0,57
+2026,1,Australian Grand Prix,10,GAS,Pierre Gasly,Alpine F1 Team,10,10,14,Lapped,1.0,57
+2026,1,Australian Grand Prix,31,OCO,Esteban Ocon,Haas F1 Team,11,11,13,Lapped,0.0,57
+2026,1,Australian Grand Prix,23,ALB,Alexander Albon,Williams,12,12,15,Lapped,0.0,57
+2026,1,Australian Grand Prix,30,LAW,Liam Lawson,RB F1 Team,13,13,8,Lapped,0.0,57
+2026,1,Australian Grand Prix,43,COL,Franco Colapinto,Alpine F1 Team,14,14,16,Lapped,0.0,56
+2026,1,Australian Grand Prix,55,SAI,Carlos Sainz,Williams,15,15,21,Lapped,0.0,56
+2026,1,Australian Grand Prix,11,PER,Sergio Pérez,Cadillac F1 Team,16,16,18,Lapped,0.0,55
+2026,1,Australian Grand Prix,18,STR,Lance Stroll,Aston Martin,17,R,22,Lapped,0.0,43
+2026,1,Australian Grand Prix,14,ALO,Fernando Alonso,Aston Martin,18,R,17,Retired,0.0,21
+2026,1,Australian Grand Prix,77,BOT,Valtteri Bottas,Cadillac F1 Team,19,R,19,Retired,0.0,15
+2026,1,Australian Grand Prix,6,HAD,Isack Hadjar,Red Bull,20,R,3,Retired,0.0,10
+2026,1,Australian Grand Prix,81,PIA,Oscar Piastri,McLaren,21,W,5,Did not start,0.0,0
+2026,1,Australian Grand Prix,27,HUL,Nico Hülkenberg,Audi,22,W,11,Did not start,0.0,0

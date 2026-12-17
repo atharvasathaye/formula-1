@@ -1,0 +1,23 @@
+Year,Round,EventName,DriverNumber,Abbreviation,FullName,TeamName,Position,ClassifiedPosition,GridPosition,Status,Points,Laps
+2026,13,Italian Grand Prix,12,ANT,Andrea Kimi Antonelli,Mercedes,1,1,19,Finished,25.0,53
+2026,13,Italian Grand Prix,63,RUS,George Russell,Mercedes,2,2,2,Finished,18.0,53
+2026,13,Italian Grand Prix,3,VER,Max Verstappen,Red Bull,3,3,5,Finished,15.0,53
+2026,13,Italian Grand Prix,1,NOR,Lando Norris,McLaren,4,4,8,Finished,12.0,53
+2026,13,Italian Grand Prix,81,PIA,Oscar Piastri,McLaren,5,5,6,Finished,10.0,53
+2026,13,Italian Grand Prix,44,HAM,Lewis Hamilton,Ferrari,6,6,4,Finished,8.0,53
+2026,13,Italian Grand Prix,10,GAS,Pierre Gasly,Alpine F1 Team,7,7,1,Finished,6.0,53
+2026,13,Italian Grand Prix,41,LIN,Arvid Lindblad,RB F1 Team,8,8,9,Finished,4.0,53
+2026,13,Italian Grand Prix,43,COL,Franco Colapinto,Alpine F1 Team,9,9,7,Finished,2.0,53
+2026,13,Italian Grand Prix,22,TSU,Yuki Tsunoda,RB F1 Team,10,10,15,Finished,1.0,53
+2026,13,Italian Grand Prix,5,BOR,Gabriel Bortoleto,Audi,11,11,10,Finished,0.0,53
+2026,13,Italian Grand Prix,27,HUL,Nico Hülkenberg,Audi,12,12,12,Finished,0.0,53
+2026,13,Italian Grand Prix,55,SAI,Carlos Sainz,Williams,13,13,13,Finished,0.0,53
+2026,13,Italian Grand Prix,30,LAW,Liam Lawson,Red Bull,14,14,22,Finished,0.0,53
+2026,13,Italian Grand Prix,87,BEA,Oliver Bearman,Haas F1 Team,15,15,11,Finished,0.0,53
+2026,13,Italian Grand Prix,31,OCO,Esteban Ocon,Haas F1 Team,16,16,14,Lapped,0.0,52
+2026,13,Italian Grand Prix,23,ALB,Alexander Albon,Williams,17,17,20,Lapped,0.0,52
+2026,13,Italian Grand Prix,11,PER,Sergio Pérez,Cadillac F1 Team,18,18,17,Lapped,0.0,52
+2026,13,Italian Grand Prix,77,BOT,Valtteri Bottas,Cadillac F1 Team,19,19,16,Lapped,0.0,51
+2026,13,Italian Grand Prix,18,STR,Lance Stroll,Aston Martin,20,R,18,Retired,0.0,26
+2026,13,Italian Grand Prix,14,ALO,Fernando Alonso,Aston Martin,21,R,21,Retired,0.0,23
+2026,13,Italian Grand Prix,16,LEC,Charles Leclerc,Ferrari,22,R,3,Retired,0.0,1

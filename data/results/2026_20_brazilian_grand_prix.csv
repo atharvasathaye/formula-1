@@ -1,0 +1,23 @@
+Year,Round,EventName,DriverNumber,Abbreviation,FullName,TeamName,Position,ClassifiedPosition,GridPosition,Status,Points,Laps
+2026,20,Brazilian Grand Prix,1,NOR,Lando Norris,McLaren,1,1,1,Finished,25.0,71
+2026,20,Brazilian Grand Prix,3,VER,Max Verstappen,Red Bull,2,2,21,Finished,18.0,71
+2026,20,Brazilian Grand Prix,6,HAD,Isack Hadjar,Red Bull,3,3,5,Finished,15.0,71
+2026,20,Brazilian Grand Prix,63,RUS,George Russell,Mercedes,4,4,7,Finished,12.0,71
+2026,20,Brazilian Grand Prix,12,ANT,Andrea Kimi Antonelli,Mercedes,5,5,2,Finished,10.0,71
+2026,20,Brazilian Grand Prix,81,PIA,Oscar Piastri,McLaren,6,6,10,Finished,8.0,71
+2026,20,Brazilian Grand Prix,30,LAW,Liam Lawson,RB F1 Team,7,7,3,Finished,6.0,71
+2026,20,Brazilian Grand Prix,16,LEC,Charles Leclerc,Ferrari,8,8,14,Finished,4.0,71
+2026,20,Brazilian Grand Prix,44,HAM,Lewis Hamilton,Ferrari,9,9,20,Lapped,2.0,70
+2026,20,Brazilian Grand Prix,27,HUL,Nico Hülkenberg,Audi,10,10,4,Lapped,1.0,70
+2026,20,Brazilian Grand Prix,41,LIN,Arvid Lindblad,RB F1 Team,11,11,18,Lapped,0.0,70
+2026,20,Brazilian Grand Prix,14,ALO,Fernando Alonso,Aston Martin,12,12,8,Lapped,0.0,70
+2026,20,Brazilian Grand Prix,43,COL,Franco Colapinto,Alpine F1 Team,13,13,13,Lapped,0.0,70
+2026,20,Brazilian Grand Prix,10,GAS,Pierre Gasly,Alpine F1 Team,14,14,15,Lapped,0.0,70
+2026,20,Brazilian Grand Prix,23,ALB,Alexander Albon,Williams,15,15,9,Lapped,0.0,70
+2026,20,Brazilian Grand Prix,5,BOR,Gabriel Bortoleto,Audi,16,16,19,Lapped,0.0,70
+2026,20,Brazilian Grand Prix,87,BEA,Oliver Bearman,Haas F1 Team,17,17,6,Lapped,0.0,70
+2026,20,Brazilian Grand Prix,11,PER,Sergio Pérez,Cadillac F1 Team,18,18,22,Lapped,0.0,69
+2026,20,Brazilian Grand Prix,55,SAI,Carlos Sainz,Williams,19,19,12,Lapped,0.0,69
+2026,20,Brazilian Grand Prix,51,CAM,Rafael Camara,Haas F1 Team,20,20,11,Lapped,0.0,69
+2026,20,Brazilian Grand Prix,18,STR,Lance Stroll,Aston Martin,21,R,16,Retired,0.0,30
+2026,20,Brazilian Grand Prix,77,BOT,Valtteri Bottas,Cadillac F1 Team,22,W,17,Did not start,0.0,0
