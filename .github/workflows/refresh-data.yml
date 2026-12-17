@@ -26,6 +26,9 @@ jobs:
           restore-keys: fastf1-
       - run: pip install -r requirements.txt pytest
       - run: python main.py
+        env:  # optional; without them only results are fetched
+          F1_USERNAME: ${{ secrets.F1_USERNAME }}
+          F1_PASSWORD: ${{ secrets.F1_PASSWORD }}
       - run: python -m pytest -q
       - run: python train_model.py
       - name: Commit new data

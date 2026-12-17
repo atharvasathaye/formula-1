@@ -1,11 +1,15 @@
 """Download race laps and results with FastF1.
 
-Each completed race of a season is saved as two CSV files:
+Each completed race of a season is saved as CSV files:
 
-- data/laps/{year}_{round:02d}_{slug}.csv     one row per lap (FastF1 ``session.laps``)
 - data/results/{year}_{round:02d}_{slug}.csv  final classification (``session.results``)
+- data/laps/{year}_{round:02d}_{slug}.csv     one row per lap (``session.laps``)
 
-Races that already have both files are skipped, so a rerun only fetches new rounds.
+Results come from the public Ergast-compatible API. Lap timing comes from Formula 1's
+live timing service, which now needs an F1 account: set F1_USERNAME and
+F1_PASSWORD to fetch laps. Without them only results are saved.
+
+Races whose results are already saved are skipped, so a rerun only fetches new rounds.
 """
 from __future__ import annotations
 
@@ -45,7 +49,8 @@ def completed_races(year: int, now: datetime | None = None) -> pd.DataFrame:
 
 def fetch_race(year: int, round_number: int, event_name: str, force: bool = False) -> bool:
     laps_path, results_path = race_paths(year, round_number, event_name)
-    if not force and os.path.exists(laps_path) and os.path.exists(results_path):
+    want_laps = bool(os.environ.get("F1_USERNAME")) and not os.path.exists(laps_path)
+    if not force and os.path.exists(results_path) and not want_laps:
         print(f"• {year} R{round_number:02d} {event_name}: already saved")
         return True
     try:
@@ -60,15 +65,21 @@ def fetch_race(year: int, round_number: int, event_name: str, force: bool = Fals
         print(f"⚠ {year} R{round_number:02d} {event_name}: no classification yet")
         return False
 
-    os.makedirs(os.path.dirname(laps_path), exist_ok=True)
     os.makedirs(os.path.dirname(results_path), exist_ok=True)
-    session.laps.reset_index(drop=True).to_csv(laps_path, index=False)
+    try:
+        laps = session.laps
+    except fastf1.exceptions.DataNotLoadedError:
+        laps = None
+    if laps is not None and not laps.empty:
+        os.makedirs(os.path.dirname(laps_path), exist_ok=True)
+        laps.reset_index(drop=True).to_csv(laps_path, index=False)
     res = results[[c for c in RESULT_COLUMNS if c in results.columns]].copy()
     res.insert(0, "EventName", event_name)
     res.insert(0, "Round", round_number)
     res.insert(0, "Year", year)
     res.to_csv(results_path, index=False)
-    print(f"✔ {year} R{round_number:02d} {event_name}: {len(session.laps)} laps")
+    lap_note = f"{len(laps)} laps" if laps is not None and not laps.empty else "no lap timing"
+    print(f"✔ {year} R{round_number:02d} {event_name}: results, {lap_note}")
     return True
 
 
