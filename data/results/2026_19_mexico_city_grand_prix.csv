@@ -1,0 +1,23 @@
+Year,Round,EventName,DriverNumber,Abbreviation,FullName,TeamName,Position,ClassifiedPosition,GridPosition,Status,Points,Laps
+2026,19,Mexico City Grand Prix,3,VER,Max Verstappen,Red Bull,1,1,5,Finished,25.0,71
+2026,19,Mexico City Grand Prix,44,HAM,Lewis Hamilton,Ferrari,2,2,1,Finished,18.0,71
+2026,19,Mexico City Grand Prix,12,ANT,Andrea Kimi Antonelli,Mercedes,3,3,4,Finished,15.0,71
+2026,19,Mexico City Grand Prix,16,LEC,Charles Leclerc,Ferrari,4,4,3,Finished,12.0,71
+2026,19,Mexico City Grand Prix,1,NOR,Lando Norris,McLaren,5,5,6,Finished,10.0,71
+2026,19,Mexico City Grand Prix,63,RUS,George Russell,Mercedes,6,6,2,Finished,8.0,71
+2026,19,Mexico City Grand Prix,30,LAW,Liam Lawson,RB F1 Team,7,7,22,Finished,6.0,71
+2026,19,Mexico City Grand Prix,5,BOR,Gabriel Bortoleto,Audi,8,8,13,Finished,4.0,71
+2026,19,Mexico City Grand Prix,6,HAD,Isack Hadjar,Red Bull,9,9,7,Finished,2.0,71
+2026,19,Mexico City Grand Prix,50,HIR,Ryo Hirakawa,Haas F1 Team,10,10,18,Finished,1.0,71
+2026,19,Mexico City Grand Prix,23,ALB,Alexander Albon,Williams,11,11,16,Finished,0.0,71
+2026,19,Mexico City Grand Prix,55,SAI,Carlos Sainz,Williams,12,12,15,Finished,0.0,71
+2026,19,Mexico City Grand Prix,81,PIA,Oscar Piastri,McLaren,13,13,12,Finished,0.0,71
+2026,19,Mexico City Grand Prix,27,HUL,Nico Hülkenberg,Audi,14,14,10,Finished,0.0,71
+2026,19,Mexico City Grand Prix,43,COL,Franco Colapinto,Alpine F1 Team,15,15,11,Finished,0.0,71
+2026,19,Mexico City Grand Prix,11,PER,Sergio Pérez,Cadillac F1 Team,16,16,20,Finished,0.0,71
+2026,19,Mexico City Grand Prix,10,GAS,Pierre Gasly,Alpine F1 Team,17,17,9,Finished,0.0,71
+2026,19,Mexico City Grand Prix,41,LIN,Arvid Lindblad,RB F1 Team,18,R,8,Retired,0.0,58
+2026,19,Mexico City Grand Prix,87,BEA,Oliver Bearman,Haas F1 Team,19,R,14,Retired,0.0,47
+2026,19,Mexico City Grand Prix,77,BOT,Valtteri Bottas,Cadillac F1 Team,20,R,21,Retired,0.0,42
+2026,19,Mexico City Grand Prix,18,STR,Lance Stroll,Aston Martin,21,R,19,Retired,0.0,5
+2026,19,Mexico City Grand Prix,14,ALO,Fernando Alonso,Aston Martin,22,R,17,Retired,0.0,5

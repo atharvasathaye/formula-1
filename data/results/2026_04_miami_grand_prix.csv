@@ -1,0 +1,23 @@
+Year,Round,EventName,DriverNumber,Abbreviation,FullName,TeamName,Position,ClassifiedPosition,GridPosition,Status,Points,Laps
+2026,4,Miami Grand Prix,12,ANT,Andrea Kimi Antonelli,Mercedes,1,1,1,Finished,25.0,57
+2026,4,Miami Grand Prix,1,NOR,Lando Norris,McLaren,2,2,4,Finished,18.0,57
+2026,4,Miami Grand Prix,81,PIA,Oscar Piastri,McLaren,3,3,7,Finished,15.0,57
+2026,4,Miami Grand Prix,63,RUS,George Russell,Mercedes,4,4,5,Finished,12.0,57
+2026,4,Miami Grand Prix,3,VER,Max Verstappen,Red Bull,5,5,2,Finished,10.0,57
+2026,4,Miami Grand Prix,44,HAM,Lewis Hamilton,Ferrari,6,6,6,Finished,8.0,57
+2026,4,Miami Grand Prix,43,COL,Franco Colapinto,Alpine F1 Team,7,7,8,Finished,6.0,57
+2026,4,Miami Grand Prix,16,LEC,Charles Leclerc,Ferrari,8,8,3,Finished,4.0,57
+2026,4,Miami Grand Prix,55,SAI,Carlos Sainz,Williams,9,9,13,Finished,2.0,57
+2026,4,Miami Grand Prix,23,ALB,Alexander Albon,Williams,10,10,15,Finished,1.0,57
+2026,4,Miami Grand Prix,87,BEA,Oliver Bearman,Haas F1 Team,11,11,12,Lapped,0.0,56
+2026,4,Miami Grand Prix,5,BOR,Gabriel Bortoleto,Audi,12,12,21,Lapped,0.0,56
+2026,4,Miami Grand Prix,31,OCO,Esteban Ocon,Haas F1 Team,13,13,14,Lapped,0.0,56
+2026,4,Miami Grand Prix,41,LIN,Arvid Lindblad,RB F1 Team,14,14,16,Lapped,0.0,56
+2026,4,Miami Grand Prix,14,ALO,Fernando Alonso,Aston Martin,15,15,17,Lapped,0.0,56
+2026,4,Miami Grand Prix,11,PER,Sergio Pérez,Cadillac F1 Team,16,16,20,Lapped,0.0,56
+2026,4,Miami Grand Prix,18,STR,Lance Stroll,Aston Martin,17,17,18,Lapped,0.0,56
+2026,4,Miami Grand Prix,77,BOT,Valtteri Bottas,Cadillac F1 Team,18,18,19,Lapped,0.0,55
+2026,4,Miami Grand Prix,27,HUL,Nico Hülkenberg,Audi,19,R,10,Retired,0.0,7
+2026,4,Miami Grand Prix,30,LAW,Liam Lawson,RB F1 Team,20,R,11,Retired,0.0,6
+2026,4,Miami Grand Prix,10,GAS,Pierre Gasly,Alpine F1 Team,21,R,9,Retired,0.0,4
+2026,4,Miami Grand Prix,6,HAD,Isack Hadjar,Red Bull,22,R,22,Retired,0.0,4

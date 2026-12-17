@@ -1,0 +1,23 @@
+Year,Round,EventName,DriverNumber,Abbreviation,FullName,TeamName,Position,ClassifiedPosition,GridPosition,Status,Points,Laps
+2026,17,Singapore Grand Prix,3,VER,Max Verstappen,Red Bull,1,1,1,Finished,25.0,62
+2026,17,Singapore Grand Prix,16,LEC,Charles Leclerc,Ferrari,2,2,2,Finished,18.0,62
+2026,17,Singapore Grand Prix,12,ANT,Andrea Kimi Antonelli,Mercedes,3,3,4,Finished,15.0,62
+2026,17,Singapore Grand Prix,1,NOR,Lando Norris,McLaren,4,4,5,Finished,12.0,62
+2026,17,Singapore Grand Prix,81,PIA,Oscar Piastri,McLaren,5,5,6,Finished,10.0,62
+2026,17,Singapore Grand Prix,44,HAM,Lewis Hamilton,Ferrari,6,6,3,Finished,8.0,62
+2026,17,Singapore Grand Prix,30,LAW,Liam Lawson,RB F1 Team,7,7,8,Finished,6.0,62
+2026,17,Singapore Grand Prix,27,HUL,Nico Hülkenberg,Audi,8,8,10,Finished,4.0,62
+2026,17,Singapore Grand Prix,63,RUS,George Russell,Mercedes,9,9,19,Finished,2.0,62
+2026,17,Singapore Grand Prix,6,HAD,Isack Hadjar,Red Bull,10,10,22,Finished,1.0,62
+2026,17,Singapore Grand Prix,10,GAS,Pierre Gasly,Alpine F1 Team,11,11,7,Lapped,0.0,61
+2026,17,Singapore Grand Prix,87,BEA,Oliver Bearman,Haas F1 Team,12,12,11,Lapped,0.0,61
+2026,17,Singapore Grand Prix,31,OCO,Esteban Ocon,Haas F1 Team,13,13,12,Lapped,0.0,61
+2026,17,Singapore Grand Prix,55,SAI,Carlos Sainz,Williams,14,14,13,Lapped,0.0,61
+2026,17,Singapore Grand Prix,41,LIN,Arvid Lindblad,RB F1 Team,15,15,9,Lapped,0.0,61
+2026,17,Singapore Grand Prix,14,ALO,Fernando Alonso,Aston Martin,16,16,20,Lapped,0.0,61
+2026,17,Singapore Grand Prix,11,PER,Sergio Pérez,Cadillac F1 Team,17,17,17,Lapped,0.0,60
+2026,17,Singapore Grand Prix,23,ALB,Alexander Albon,Williams,18,18,16,Retired,0.0,59
+2026,17,Singapore Grand Prix,77,BOT,Valtteri Bottas,Cadillac F1 Team,19,19,18,Lapped,0.0,59
+2026,17,Singapore Grand Prix,18,STR,Lance Stroll,Aston Martin,20,R,21,Retired,0.0,36
+2026,17,Singapore Grand Prix,43,COL,Franco Colapinto,Alpine F1 Team,21,R,15,Retired,0.0,29
+2026,17,Singapore Grand Prix,5,BOR,Gabriel Bortoleto,Audi,22,R,14,Retired,0.0,7

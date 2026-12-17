@@ -1,0 +1,21 @@
+Year,Round,EventName,DriverNumber,Abbreviation,FullName,TeamName,Position,ClassifiedPosition,GridPosition,Status,Points,Laps
+2025,2,Chinese Grand Prix,81,PIA,Oscar Piastri,McLaren,1,1,1,Finished,25.0,56
+2025,2,Chinese Grand Prix,1,NOR,Lando Norris,McLaren,2,2,3,Finished,18.0,56
+2025,2,Chinese Grand Prix,63,RUS,George Russell,Mercedes,3,3,2,Finished,15.0,56
+2025,2,Chinese Grand Prix,3,VER,Max Verstappen,Red Bull,4,4,4,Finished,12.0,56
+2025,2,Chinese Grand Prix,31,OCO,Esteban Ocon,Haas F1 Team,5,5,11,Finished,10.0,56
+2025,2,Chinese Grand Prix,12,ANT,Andrea Kimi Antonelli,Mercedes,6,6,8,Finished,8.0,56
+2025,2,Chinese Grand Prix,23,ALB,Alexander Albon,Williams,7,7,10,Finished,6.0,56
+2025,2,Chinese Grand Prix,87,BEA,Oliver Bearman,Haas F1 Team,8,8,17,Finished,4.0,56
+2025,2,Chinese Grand Prix,18,STR,Lance Stroll,Aston Martin,9,9,14,Finished,2.0,56
+2025,2,Chinese Grand Prix,55,SAI,Carlos Sainz,Williams,10,10,15,Finished,1.0,56
+2025,2,Chinese Grand Prix,6,HAD,Isack Hadjar,RB F1 Team,11,11,7,Finished,0.0,56
+2025,2,Chinese Grand Prix,30,LAW,Liam Lawson,Red Bull,12,12,20,Finished,0.0,56
+2025,2,Chinese Grand Prix,7,DOO,Jack Doohan,Alpine F1 Team,13,13,18,Finished,0.0,56
+2025,2,Chinese Grand Prix,5,BOR,Gabriel Bortoleto,Sauber,14,14,19,Lapped,0.0,55
+2025,2,Chinese Grand Prix,27,HUL,Nico Hülkenberg,Sauber,15,15,12,Lapped,0.0,55
+2025,2,Chinese Grand Prix,22,TSU,Yuki Tsunoda,RB F1 Team,16,16,9,Lapped,0.0,55
+2025,2,Chinese Grand Prix,14,ALO,Fernando Alonso,Aston Martin,17,R,13,Retired,0.0,4
+2025,2,Chinese Grand Prix,16,LEC,Charles Leclerc,Ferrari,18,D,6,Disqualified,0.0,0
+2025,2,Chinese Grand Prix,44,HAM,Lewis Hamilton,Ferrari,19,D,5,Disqualified,0.0,0
+2025,2,Chinese Grand Prix,10,GAS,Pierre Gasly,Alpine F1 Team,20,D,16,Disqualified,0.0,0

@@ -1,0 +1,23 @@
+Year,Round,EventName,DriverNumber,Abbreviation,FullName,TeamName,Position,ClassifiedPosition,GridPosition,Status,Points,Laps
+2026,18,United States Grand Prix,12,ANT,Andrea Kimi Antonelli,Mercedes,1,1,1,Finished,25.0,56
+2026,18,United States Grand Prix,16,LEC,Charles Leclerc,Ferrari,2,2,4,Finished,18.0,56
+2026,18,United States Grand Prix,3,VER,Max Verstappen,Red Bull,3,3,2,Finished,15.0,56
+2026,18,United States Grand Prix,44,HAM,Lewis Hamilton,Ferrari,4,4,5,Finished,12.0,56
+2026,18,United States Grand Prix,1,NOR,Lando Norris,McLaren,5,5,8,Finished,10.0,56
+2026,18,United States Grand Prix,6,HAD,Isack Hadjar,Red Bull,6,6,3,Finished,8.0,56
+2026,18,United States Grand Prix,81,PIA,Oscar Piastri,McLaren,7,7,7,Finished,6.0,56
+2026,18,United States Grand Prix,63,RUS,George Russell,Mercedes,8,8,6,Finished,4.0,56
+2026,18,United States Grand Prix,30,LAW,Liam Lawson,RB F1 Team,9,9,9,Finished,2.0,56
+2026,18,United States Grand Prix,10,GAS,Pierre Gasly,Alpine F1 Team,10,10,10,Finished,1.0,56
+2026,18,United States Grand Prix,27,HUL,Nico Hülkenberg,Audi,11,11,11,Finished,0.0,56
+2026,18,United States Grand Prix,41,LIN,Arvid Lindblad,RB F1 Team,12,12,14,Lapped,0.0,55
+2026,18,United States Grand Prix,5,BOR,Gabriel Bortoleto,Audi,13,13,21,Lapped,0.0,55
+2026,18,United States Grand Prix,31,OCO,Esteban Ocon,Haas F1 Team,14,14,15,Lapped,0.0,55
+2026,18,United States Grand Prix,18,STR,Lance Stroll,Aston Martin,15,15,22,Lapped,0.0,55
+2026,18,United States Grand Prix,14,ALO,Fernando Alonso,Aston Martin,16,16,12,Lapped,0.0,55
+2026,18,United States Grand Prix,23,ALB,Alexander Albon,Williams,17,17,17,Lapped,0.0,55
+2026,18,United States Grand Prix,55,SAI,Carlos Sainz,Williams,18,18,16,Lapped,0.0,55
+2026,18,United States Grand Prix,11,PER,Sergio Pérez,Cadillac F1 Team,19,19,18,Lapped,0.0,55
+2026,18,United States Grand Prix,77,BOT,Valtteri Bottas,Cadillac F1 Team,20,R,19,Retired,0.0,48
+2026,18,United States Grand Prix,43,COL,Franco Colapinto,Alpine F1 Team,21,R,20,Retired,0.0,35
+2026,18,United States Grand Prix,87,BEA,Oliver Bearman,Haas F1 Team,22,R,13,Retired,0.0,24

@@ -1,0 +1,23 @@
+Year,Round,EventName,DriverNumber,Abbreviation,FullName,TeamName,Position,ClassifiedPosition,GridPosition,Status,Points,Laps
+2026,6,Monaco Grand Prix,12,ANT,Andrea Kimi Antonelli,Mercedes,1,1,1,Finished,25.0,78
+2026,6,Monaco Grand Prix,44,HAM,Lewis Hamilton,Ferrari,2,2,3,Finished,18.0,78
+2026,6,Monaco Grand Prix,6,HAD,Isack Hadjar,Red Bull,3,3,5,Finished,15.0,78
+2026,6,Monaco Grand Prix,81,PIA,Oscar Piastri,McLaren,4,4,7,Finished,12.0,78
+2026,6,Monaco Grand Prix,30,LAW,Liam Lawson,RB F1 Team,5,5,10,Finished,10.0,78
+2026,6,Monaco Grand Prix,41,LIN,Arvid Lindblad,RB F1 Team,6,6,15,Finished,8.0,78
+2026,6,Monaco Grand Prix,10,GAS,Pierre Gasly,Alpine F1 Team,7,7,9,Finished,6.0,78
+2026,6,Monaco Grand Prix,23,ALB,Alexander Albon,Williams,8,8,11,Finished,4.0,78
+2026,6,Monaco Grand Prix,31,OCO,Esteban Ocon,Haas F1 Team,9,9,17,Finished,2.0,78
+2026,6,Monaco Grand Prix,14,ALO,Fernando Alonso,Aston Martin,10,10,21,Finished,1.0,78
+2026,6,Monaco Grand Prix,5,BOR,Gabriel Bortoleto,Audi,11,11,16,Finished,0.0,78
+2026,6,Monaco Grand Prix,63,RUS,George Russell,Mercedes,12,12,6,Finished,0.0,78
+2026,6,Monaco Grand Prix,27,HUL,Nico Hülkenberg,Audi,13,13,13,Finished,0.0,78
+2026,6,Monaco Grand Prix,43,COL,Franco Colapinto,Alpine F1 Team,14,14,14,Finished,0.0,78
+2026,6,Monaco Grand Prix,11,PER,Sergio Pérez,Cadillac F1 Team,15,15,18,Finished,0.0,78
+2026,6,Monaco Grand Prix,55,SAI,Carlos Sainz,Williams,16,16,12,Retired,0.0,70
+2026,6,Monaco Grand Prix,16,LEC,Charles Leclerc,Ferrari,17,R,4,Retired,0.0,64
+2026,6,Monaco Grand Prix,18,STR,Lance Stroll,Aston Martin,18,R,22,Retired,0.0,56
+2026,6,Monaco Grand Prix,1,NOR,Lando Norris,McLaren,19,R,8,Retired,0.0,43
+2026,6,Monaco Grand Prix,87,BEA,Oliver Bearman,Haas F1 Team,20,R,19,Retired,0.0,27
+2026,6,Monaco Grand Prix,77,BOT,Valtteri Bottas,Cadillac F1 Team,21,R,20,Retired,0.0,15
+2026,6,Monaco Grand Prix,3,VER,Max Verstappen,Red Bull,22,R,2,Retired,0.0,0

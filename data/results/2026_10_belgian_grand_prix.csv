@@ -1,0 +1,23 @@
+Year,Round,EventName,DriverNumber,Abbreviation,FullName,TeamName,Position,ClassifiedPosition,GridPosition,Status,Points,Laps
+2026,10,Belgian Grand Prix,12,ANT,Andrea Kimi Antonelli,Mercedes,1,1,1,Finished,25.0,44
+2026,10,Belgian Grand Prix,16,LEC,Charles Leclerc,Ferrari,2,2,4,Finished,18.0,44
+2026,10,Belgian Grand Prix,3,VER,Max Verstappen,Red Bull,3,3,2,Finished,15.0,44
+2026,10,Belgian Grand Prix,44,HAM,Lewis Hamilton,Ferrari,4,4,5,Finished,12.0,44
+2026,10,Belgian Grand Prix,81,PIA,Oscar Piastri,McLaren,5,5,6,Finished,10.0,44
+2026,10,Belgian Grand Prix,6,HAD,Isack Hadjar,Red Bull,6,6,21,Finished,8.0,44
+2026,10,Belgian Grand Prix,1,NOR,Lando Norris,McLaren,7,7,13,Finished,6.0,44
+2026,10,Belgian Grand Prix,5,BOR,Gabriel Bortoleto,Audi,8,8,8,Finished,4.0,44
+2026,10,Belgian Grand Prix,41,LIN,Arvid Lindblad,RB F1 Team,9,9,7,Finished,2.0,44
+2026,10,Belgian Grand Prix,43,COL,Franco Colapinto,Alpine F1 Team,10,10,11,Finished,1.0,44
+2026,10,Belgian Grand Prix,10,GAS,Pierre Gasly,Alpine F1 Team,11,11,10,Finished,0.0,44
+2026,10,Belgian Grand Prix,30,LAW,Liam Lawson,RB F1 Team,12,12,9,Finished,0.0,44
+2026,10,Belgian Grand Prix,27,HUL,Nico Hülkenberg,Audi,13,13,12,Finished,0.0,44
+2026,10,Belgian Grand Prix,87,BEA,Oliver Bearman,Haas F1 Team,14,14,14,Finished,0.0,44
+2026,10,Belgian Grand Prix,23,ALB,Alexander Albon,Williams,15,15,15,Finished,0.0,44
+2026,10,Belgian Grand Prix,55,SAI,Carlos Sainz,Williams,16,16,19,Finished,0.0,44
+2026,10,Belgian Grand Prix,31,OCO,Esteban Ocon,Haas F1 Team,17,17,16,Finished,0.0,44
+2026,10,Belgian Grand Prix,77,BOT,Valtteri Bottas,Cadillac F1 Team,18,18,17,Lapped,0.0,43
+2026,10,Belgian Grand Prix,14,ALO,Fernando Alonso,Aston Martin,19,19,22,Lapped,0.0,42
+2026,10,Belgian Grand Prix,18,STR,Lance Stroll,Aston Martin,20,R,20,Retired,0.0,25
+2026,10,Belgian Grand Prix,11,PER,Sergio Pérez,Cadillac F1 Team,21,R,18,Retired,0.0,13
+2026,10,Belgian Grand Prix,63,RUS,George Russell,Mercedes,22,R,3,Retired,0.0,0

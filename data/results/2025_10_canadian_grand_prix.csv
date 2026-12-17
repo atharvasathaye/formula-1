@@ -1,0 +1,21 @@
+Year,Round,EventName,DriverNumber,Abbreviation,FullName,TeamName,Position,ClassifiedPosition,GridPosition,Status,Points,Laps
+2025,10,Canadian Grand Prix,63,RUS,George Russell,Mercedes,1,1,1,Finished,25.0,70
+2025,10,Canadian Grand Prix,3,VER,Max Verstappen,Red Bull,2,2,2,Finished,18.0,70
+2025,10,Canadian Grand Prix,12,ANT,Andrea Kimi Antonelli,Mercedes,3,3,4,Finished,15.0,70
+2025,10,Canadian Grand Prix,81,PIA,Oscar Piastri,McLaren,4,4,3,Finished,12.0,70
+2025,10,Canadian Grand Prix,16,LEC,Charles Leclerc,Ferrari,5,5,8,Finished,10.0,70
+2025,10,Canadian Grand Prix,44,HAM,Lewis Hamilton,Ferrari,6,6,5,Finished,8.0,70
+2025,10,Canadian Grand Prix,14,ALO,Fernando Alonso,Aston Martin,7,7,6,Finished,6.0,70
+2025,10,Canadian Grand Prix,27,HUL,Nico Hülkenberg,Sauber,8,8,11,Finished,4.0,70
+2025,10,Canadian Grand Prix,31,OCO,Esteban Ocon,Haas F1 Team,9,9,14,Lapped,2.0,69
+2025,10,Canadian Grand Prix,55,SAI,Carlos Sainz,Williams,10,10,16,Lapped,1.0,69
+2025,10,Canadian Grand Prix,87,BEA,Oliver Bearman,Haas F1 Team,11,11,13,Lapped,0.0,69
+2025,10,Canadian Grand Prix,22,TSU,Yuki Tsunoda,Red Bull,12,12,18,Lapped,0.0,69
+2025,10,Canadian Grand Prix,43,COL,Franco Colapinto,Alpine F1 Team,13,13,10,Lapped,0.0,69
+2025,10,Canadian Grand Prix,5,BOR,Gabriel Bortoleto,Sauber,14,14,15,Lapped,0.0,69
+2025,10,Canadian Grand Prix,10,GAS,Pierre Gasly,Alpine F1 Team,15,15,20,Lapped,0.0,69
+2025,10,Canadian Grand Prix,6,HAD,Isack Hadjar,RB F1 Team,16,16,12,Lapped,0.0,69
+2025,10,Canadian Grand Prix,18,STR,Lance Stroll,Aston Martin,17,17,17,Lapped,0.0,69
+2025,10,Canadian Grand Prix,1,NOR,Lando Norris,McLaren,18,18,7,Retired,0.0,66
+2025,10,Canadian Grand Prix,30,LAW,Liam Lawson,RB F1 Team,19,R,19,Retired,0.0,53
+2025,10,Canadian Grand Prix,23,ALB,Alexander Albon,Williams,20,R,9,Retired,0.0,46

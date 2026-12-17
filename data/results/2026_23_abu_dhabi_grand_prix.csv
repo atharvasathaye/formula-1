@@ -1,0 +1,23 @@
+Year,Round,EventName,DriverNumber,Abbreviation,FullName,TeamName,Position,ClassifiedPosition,GridPosition,Status,Points,Laps
+2026,23,Abu Dhabi Grand Prix,3,VER,Max Verstappen,Red Bull,1,1,4,Finished,25.0,58
+2026,23,Abu Dhabi Grand Prix,81,PIA,Oscar Piastri,McLaren,2,2,5,Finished,18.0,58
+2026,23,Abu Dhabi Grand Prix,12,ANT,Andrea Kimi Antonelli,Mercedes,3,3,2,Finished,15.0,58
+2026,23,Abu Dhabi Grand Prix,63,RUS,George Russell,Mercedes,4,4,3,Finished,12.0,58
+2026,23,Abu Dhabi Grand Prix,1,NOR,Lando Norris,McLaren,5,5,7,Finished,10.0,58
+2026,23,Abu Dhabi Grand Prix,44,HAM,Lewis Hamilton,Ferrari,6,6,6,Finished,8.0,58
+2026,23,Abu Dhabi Grand Prix,16,LEC,Charles Leclerc,Ferrari,7,7,8,Finished,6.0,58
+2026,23,Abu Dhabi Grand Prix,6,HAD,Isack Hadjar,Red Bull,8,8,1,Finished,4.0,58
+2026,23,Abu Dhabi Grand Prix,10,GAS,Pierre Gasly,Alpine F1 Team,9,9,11,Finished,2.0,58
+2026,23,Abu Dhabi Grand Prix,87,BEA,Oliver Bearman,Haas F1 Team,10,10,14,Finished,1.0,58
+2026,23,Abu Dhabi Grand Prix,43,COL,Franco Colapinto,Alpine F1 Team,11,11,13,Finished,0.0,58
+2026,23,Abu Dhabi Grand Prix,27,HUL,Nico Hülkenberg,Audi,12,12,12,Finished,0.0,58
+2026,23,Abu Dhabi Grand Prix,30,LAW,Liam Lawson,RB F1 Team,13,13,10,Finished,0.0,58
+2026,23,Abu Dhabi Grand Prix,55,SAI,Carlos Sainz,Williams,14,14,15,Lapped,0.0,57
+2026,23,Abu Dhabi Grand Prix,51,CAM,Rafael Camara,Haas F1 Team,15,15,18,Lapped,0.0,57
+2026,23,Abu Dhabi Grand Prix,14,ALO,Fernando Alonso,Aston Martin,16,16,19,Lapped,0.0,57
+2026,23,Abu Dhabi Grand Prix,23,ALB,Alexander Albon,Williams,17,17,17,Lapped,0.0,57
+2026,23,Abu Dhabi Grand Prix,18,STR,Lance Stroll,Aston Martin,18,18,20,Lapped,0.0,57
+2026,23,Abu Dhabi Grand Prix,11,PER,Sergio Pérez,Cadillac F1 Team,19,19,22,Lapped,0.0,56
+2026,23,Abu Dhabi Grand Prix,5,BOR,Gabriel Bortoleto,Audi,20,R,16,Retired,0.0,36
+2026,23,Abu Dhabi Grand Prix,77,BOT,Valtteri Bottas,Cadillac F1 Team,21,R,21,Retired,0.0,23
+2026,23,Abu Dhabi Grand Prix,41,LIN,Arvid Lindblad,RB F1 Team,22,R,9,Retired,0.0,0

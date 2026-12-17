@@ -1,0 +1,23 @@
+Year,Round,EventName,DriverNumber,Abbreviation,FullName,TeamName,Position,ClassifiedPosition,GridPosition,Status,Points,Laps
+2026,12,Dutch Grand Prix,1,NOR,Lando Norris,McLaren,1,1,1,Finished,25.0,72
+2026,12,Dutch Grand Prix,12,ANT,Andrea Kimi Antonelli,Mercedes,2,2,3,Finished,18.0,72
+2026,12,Dutch Grand Prix,63,RUS,George Russell,Mercedes,3,3,2,Finished,15.0,72
+2026,12,Dutch Grand Prix,44,HAM,Lewis Hamilton,Ferrari,4,4,5,Finished,12.0,72
+2026,12,Dutch Grand Prix,16,LEC,Charles Leclerc,Ferrari,5,5,6,Finished,10.0,72
+2026,12,Dutch Grand Prix,81,PIA,Oscar Piastri,McLaren,6,6,4,Finished,8.0,72
+2026,12,Dutch Grand Prix,30,LAW,Liam Lawson,Red Bull,7,7,8,Finished,6.0,72
+2026,12,Dutch Grand Prix,27,HUL,Nico Hülkenberg,Audi,8,8,13,Lapped,4.0,71
+2026,12,Dutch Grand Prix,14,ALO,Fernando Alonso,Aston Martin,9,9,18,Lapped,2.0,71
+2026,12,Dutch Grand Prix,10,GAS,Pierre Gasly,Alpine F1 Team,10,10,11,Lapped,1.0,71
+2026,12,Dutch Grand Prix,22,TSU,Yuki Tsunoda,RB F1 Team,11,11,12,Lapped,0.0,71
+2026,12,Dutch Grand Prix,41,LIN,Arvid Lindblad,RB F1 Team,12,12,10,Lapped,0.0,71
+2026,12,Dutch Grand Prix,5,BOR,Gabriel Bortoleto,Audi,13,13,9,Lapped,0.0,71
+2026,12,Dutch Grand Prix,43,COL,Franco Colapinto,Alpine F1 Team,14,14,14,Lapped,0.0,70
+2026,12,Dutch Grand Prix,11,PER,Sergio Pérez,Cadillac F1 Team,15,15,22,Lapped,0.0,70
+2026,12,Dutch Grand Prix,55,SAI,Carlos Sainz,Williams,16,16,17,Lapped,0.0,70
+2026,12,Dutch Grand Prix,23,ALB,Alexander Albon,Williams,17,17,16,Retired,0.0,66
+2026,12,Dutch Grand Prix,77,BOT,Valtteri Bottas,Cadillac F1 Team,18,R,21,Retired,0.0,61
+2026,12,Dutch Grand Prix,31,OCO,Esteban Ocon,Haas F1 Team,19,R,15,Retired,0.0,52
+2026,12,Dutch Grand Prix,18,STR,Lance Stroll,Aston Martin,20,R,19,Retired,0.0,45
+2026,12,Dutch Grand Prix,87,BEA,Oliver Bearman,Haas F1 Team,21,R,20,Retired,0.0,2
+2026,12,Dutch Grand Prix,3,VER,Max Verstappen,Red Bull,22,R,7,Retired,0.0,0

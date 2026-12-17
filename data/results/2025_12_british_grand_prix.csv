@@ -1,0 +1,21 @@
+Year,Round,EventName,DriverNumber,Abbreviation,FullName,TeamName,Position,ClassifiedPosition,GridPosition,Status,Points,Laps
+2025,12,British Grand Prix,1,NOR,Lando Norris,McLaren,1,1,3,Finished,25.0,52
+2025,12,British Grand Prix,81,PIA,Oscar Piastri,McLaren,2,2,2,Finished,18.0,52
+2025,12,British Grand Prix,27,HUL,Nico Hülkenberg,Sauber,3,3,19,Finished,15.0,52
+2025,12,British Grand Prix,44,HAM,Lewis Hamilton,Ferrari,4,4,5,Finished,12.0,52
+2025,12,British Grand Prix,3,VER,Max Verstappen,Red Bull,5,5,1,Finished,10.0,52
+2025,12,British Grand Prix,10,GAS,Pierre Gasly,Alpine F1 Team,6,6,8,Finished,8.0,52
+2025,12,British Grand Prix,18,STR,Lance Stroll,Aston Martin,7,7,17,Finished,6.0,52
+2025,12,British Grand Prix,23,ALB,Alexander Albon,Williams,8,8,13,Finished,4.0,52
+2025,12,British Grand Prix,14,ALO,Fernando Alonso,Aston Martin,9,9,7,Finished,2.0,52
+2025,12,British Grand Prix,63,RUS,George Russell,Mercedes,10,10,4,Finished,1.0,52
+2025,12,British Grand Prix,87,BEA,Oliver Bearman,Haas F1 Team,11,11,18,Finished,0.0,52
+2025,12,British Grand Prix,55,SAI,Carlos Sainz,Williams,12,12,9,Finished,0.0,52
+2025,12,British Grand Prix,31,OCO,Esteban Ocon,Haas F1 Team,13,13,14,Finished,0.0,52
+2025,12,British Grand Prix,16,LEC,Charles Leclerc,Ferrari,14,14,6,Finished,0.0,52
+2025,12,British Grand Prix,22,TSU,Yuki Tsunoda,Red Bull,15,15,11,Lapped,0.0,51
+2025,12,British Grand Prix,12,ANT,Andrea Kimi Antonelli,Mercedes,16,R,10,Retired,0.0,23
+2025,12,British Grand Prix,6,HAD,Isack Hadjar,RB F1 Team,17,R,12,Retired,0.0,17
+2025,12,British Grand Prix,5,BOR,Gabriel Bortoleto,Sauber,18,R,16,Retired,0.0,3
+2025,12,British Grand Prix,30,LAW,Liam Lawson,RB F1 Team,19,R,15,Retired,0.0,0
+2025,12,British Grand Prix,43,COL,Franco Colapinto,Alpine F1 Team,20,W,20,Did not start,0.0,0

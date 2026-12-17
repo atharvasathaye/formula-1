@@ -1,0 +1,23 @@
+Year,Round,EventName,DriverNumber,Abbreviation,FullName,TeamName,Position,ClassifiedPosition,GridPosition,Status,Points,Laps
+2026,5,Canadian Grand Prix,12,ANT,Andrea Kimi Antonelli,Mercedes,1,1,2,Finished,25.0,68
+2026,5,Canadian Grand Prix,44,HAM,Lewis Hamilton,Ferrari,2,2,5,Finished,18.0,68
+2026,5,Canadian Grand Prix,3,VER,Max Verstappen,Red Bull,3,3,6,Finished,15.0,68
+2026,5,Canadian Grand Prix,16,LEC,Charles Leclerc,Ferrari,4,4,8,Finished,12.0,68
+2026,5,Canadian Grand Prix,6,HAD,Isack Hadjar,Red Bull,5,5,7,Lapped,10.0,67
+2026,5,Canadian Grand Prix,43,COL,Franco Colapinto,Alpine F1 Team,6,6,10,Lapped,8.0,67
+2026,5,Canadian Grand Prix,30,LAW,Liam Lawson,RB F1 Team,7,7,12,Lapped,6.0,67
+2026,5,Canadian Grand Prix,10,GAS,Pierre Gasly,Alpine F1 Team,8,8,14,Lapped,4.0,67
+2026,5,Canadian Grand Prix,55,SAI,Carlos Sainz,Williams,9,9,15,Lapped,2.0,67
+2026,5,Canadian Grand Prix,87,BEA,Oliver Bearman,Haas F1 Team,10,10,16,Lapped,1.0,67
+2026,5,Canadian Grand Prix,81,PIA,Oscar Piastri,McLaren,11,11,4,Lapped,0.0,66
+2026,5,Canadian Grand Prix,27,HUL,Nico Hülkenberg,Audi,12,12,11,Lapped,0.0,66
+2026,5,Canadian Grand Prix,5,BOR,Gabriel Bortoleto,Audi,13,13,13,Lapped,0.0,66
+2026,5,Canadian Grand Prix,31,OCO,Esteban Ocon,Haas F1 Team,14,14,17,Lapped,0.0,66
+2026,5,Canadian Grand Prix,18,STR,Lance Stroll,Aston Martin,15,15,22,Lapped,0.0,64
+2026,5,Canadian Grand Prix,77,BOT,Valtteri Bottas,Cadillac F1 Team,16,16,21,Lapped,0.0,64
+2026,5,Canadian Grand Prix,11,PER,Sergio Pérez,Cadillac F1 Team,17,R,20,Retired,0.0,39
+2026,5,Canadian Grand Prix,1,NOR,Lando Norris,McLaren,18,R,3,Retired,0.0,38
+2026,5,Canadian Grand Prix,63,RUS,George Russell,Mercedes,19,R,1,Retired,0.0,29
+2026,5,Canadian Grand Prix,14,ALO,Fernando Alonso,Aston Martin,20,R,19,Retired,0.0,23
+2026,5,Canadian Grand Prix,23,ALB,Alexander Albon,Williams,21,R,18,Retired,0.0,11
+2026,5,Canadian Grand Prix,41,LIN,Arvid Lindblad,RB F1 Team,22,W,9,Did not start,0.0,0

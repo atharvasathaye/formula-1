@@ -1,0 +1,21 @@
+Year,Round,EventName,DriverNumber,Abbreviation,FullName,TeamName,Position,ClassifiedPosition,GridPosition,Status,Points,Laps
+2025,22,Las Vegas Grand Prix,3,VER,Max Verstappen,Red Bull,1,1,2,Finished,25.0,50
+2025,22,Las Vegas Grand Prix,63,RUS,George Russell,Mercedes,2,2,4,Finished,18.0,50
+2025,22,Las Vegas Grand Prix,12,ANT,Andrea Kimi Antonelli,Mercedes,3,3,17,Finished,15.0,50
+2025,22,Las Vegas Grand Prix,16,LEC,Charles Leclerc,Ferrari,4,4,9,Finished,12.0,50
+2025,22,Las Vegas Grand Prix,55,SAI,Carlos Sainz,Williams,5,5,3,Finished,10.0,50
+2025,22,Las Vegas Grand Prix,6,HAD,Isack Hadjar,RB F1 Team,6,6,8,Finished,8.0,50
+2025,22,Las Vegas Grand Prix,27,HUL,Nico Hülkenberg,Sauber,7,7,11,Finished,6.0,50
+2025,22,Las Vegas Grand Prix,44,HAM,Lewis Hamilton,Ferrari,8,8,19,Finished,4.0,50
+2025,22,Las Vegas Grand Prix,31,OCO,Esteban Ocon,Haas F1 Team,9,9,13,Finished,2.0,50
+2025,22,Las Vegas Grand Prix,87,BEA,Oliver Bearman,Haas F1 Team,10,10,14,Finished,1.0,50
+2025,22,Las Vegas Grand Prix,14,ALO,Fernando Alonso,Aston Martin,11,11,7,Finished,0.0,50
+2025,22,Las Vegas Grand Prix,22,TSU,Yuki Tsunoda,Red Bull,12,12,20,Finished,0.0,50
+2025,22,Las Vegas Grand Prix,10,GAS,Pierre Gasly,Alpine F1 Team,13,13,10,Finished,0.0,50
+2025,22,Las Vegas Grand Prix,30,LAW,Liam Lawson,RB F1 Team,14,14,6,Lapped,0.0,49
+2025,22,Las Vegas Grand Prix,43,COL,Franco Colapinto,Alpine F1 Team,15,15,15,Lapped,0.0,49
+2025,22,Las Vegas Grand Prix,23,ALB,Alexander Albon,Williams,16,R,16,Retired,0.0,35
+2025,22,Las Vegas Grand Prix,5,BOR,Gabriel Bortoleto,Sauber,17,R,18,Retired,0.0,2
+2025,22,Las Vegas Grand Prix,18,STR,Lance Stroll,Aston Martin,18,R,12,Retired,0.0,0
+2025,22,Las Vegas Grand Prix,1,NOR,Lando Norris,McLaren,19,D,1,Disqualified,0.0,50
+2025,22,Las Vegas Grand Prix,81,PIA,Oscar Piastri,McLaren,20,D,5,Disqualified,0.0,50
