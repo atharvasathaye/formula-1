@@ -45,7 +45,7 @@ else:
                 "so it can't score this one.")
     else:
         st.caption("Trained only on races before this one, using the starting grid and each "
-                   "driver's and team's points in their last five races.")
+                   "driver's points in their last five races.")
         view = scored[["Driver", "Team", "GridPosition", "WinProbability", "Position"]].rename(
             columns={"GridPosition": "Grid", "WinProbability": "Win probability",
                      "Position": "Finished"})

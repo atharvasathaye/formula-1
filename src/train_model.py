@@ -15,7 +15,7 @@ MIN_TRAIN_RACES = 5
 
 
 def make_model():
-    return make_pipeline(StandardScaler(), LogisticRegression(C=1.0, max_iter=1000))
+    return make_pipeline(StandardScaler(), LogisticRegression(max_iter=1000))
 
 
 def win_probabilities(model, race_rows: pd.DataFrame) -> np.ndarray:

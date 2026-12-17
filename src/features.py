@@ -11,7 +11,10 @@ import os
 import numpy as np
 import pandas as pd
 
-FEATURES = ["GridPosition", "DriverForm", "TeamForm"]
+# Log of the grid slot: the gap between P1 and P3 matters far more than P15 vs P17.
+# TeamForm is kept in the table but left out of the model: on 2025-26 it made held-out
+# predictions worse (mean log loss 1.18 vs 1.16 with grid and driver form alone).
+FEATURES = ["LogGrid", "DriverForm"]
 FORM_WINDOW = 5  # races
 
 
@@ -33,6 +36,7 @@ def build_race_table(results: pd.DataFrame) -> pd.DataFrame:
     grid = df["GridPosition"].fillna(0)
     field = df.groupby(["Year", "Round"])["Driver"].transform("size")
     df["GridPosition"] = np.where(grid <= 0, field + 1, grid)
+    df["LogGrid"] = np.log(df["GridPosition"])
 
     df = df.sort_values(["Year", "Round", "GridPosition"]).reset_index(drop=True)
     df["RaceKey"] = df["Year"] * 100 + df["Round"]
