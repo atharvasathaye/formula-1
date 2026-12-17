@@ -1,19 +1,90 @@
+"""Download race laps and results with FastF1.
+
+Each completed race of a season is saved as two CSV files:
+
+- data/laps/{year}_{round:02d}_{slug}.csv     one row per lap (FastF1 ``session.laps``)
+- data/results/{year}_{round:02d}_{slug}.csv  final classification (``session.results``)
+
+Races that already have both files are skipped, so a rerun only fetches new rounds.
+"""
+from __future__ import annotations
+
+import os
+import re
+from datetime import datetime, timezone
+
 import fastf1
 import pandas as pd
-import os
 
-fastf1.Cache.enable_cache('cache')
+DATA_DIR = "data"
+CACHE_DIR = "cache"
+
+RESULT_COLUMNS = [
+    "DriverNumber", "Abbreviation", "FullName", "TeamName", "Position",
+    "ClassifiedPosition", "GridPosition", "Status", "Points", "Laps",
+]
+
+
+def _slug(name: str) -> str:
+    return re.sub(r"[^a-z0-9]+", "_", name.lower()).strip("_")
+
+
+def race_paths(year: int, round_number: int, event_name: str) -> tuple[str, str]:
+    stem = f"{year}_{round_number:02d}_{_slug(event_name)}.csv"
+    return (os.path.join(DATA_DIR, "laps", stem), os.path.join(DATA_DIR, "results", stem))
+
+
+def completed_races(year: int, now: datetime | None = None) -> pd.DataFrame:
+    """Race weekends of ``year`` whose race date has passed."""
+    now = now or datetime.now(timezone.utc)
+    schedule = fastf1.get_event_schedule(year, include_testing=False)
+    race_dates = pd.to_datetime(schedule["Session5DateUtc"], utc=True)
+    done = schedule[(schedule["RoundNumber"] > 0) & (race_dates < now)]
+    return done[["RoundNumber", "EventName", "Country", "Location"]]
+
+
+def fetch_race(year: int, round_number: int, event_name: str, force: bool = False) -> bool:
+    laps_path, results_path = race_paths(year, round_number, event_name)
+    if not force and os.path.exists(laps_path) and os.path.exists(results_path):
+        print(f"• {year} R{round_number:02d} {event_name}: already saved")
+        return True
+    try:
+        session = fastf1.get_session(year, round_number, "R")
+        session.load(laps=True, telemetry=False, weather=False, messages=True)
+    except Exception as exc:  # network errors, data not published yet
+        print(f"⚠ {year} R{round_number:02d} {event_name}: {exc}")
+        return False
+
+    results = session.results
+    if results is None or results.empty or results["Position"].isna().all():
+        print(f"⚠ {year} R{round_number:02d} {event_name}: no classification yet")
+        return False
+
+    os.makedirs(os.path.dirname(laps_path), exist_ok=True)
+    os.makedirs(os.path.dirname(results_path), exist_ok=True)
+    session.laps.reset_index(drop=True).to_csv(laps_path, index=False)
+    res = results[[c for c in RESULT_COLUMNS if c in results.columns]].copy()
+    res.insert(0, "EventName", event_name)
+    res.insert(0, "Round", round_number)
+    res.insert(0, "Year", year)
+    res.to_csv(results_path, index=False)
+    print(f"✔ {year} R{round_number:02d} {event_name}: {len(session.laps)} laps")
+    return True
+
+
+def fetch_season(year: int, force: bool = False) -> int:
+    os.makedirs(CACHE_DIR, exist_ok=True)
+    fastf1.Cache.enable_cache(CACHE_DIR)
+    ok = 0
+    for _, ev in completed_races(year).iterrows():
+        ok += fetch_race(year, int(ev["RoundNumber"]), ev["EventName"], force=force)
+    return ok
+
 
 def fetch_fastf1_race(year, race_name):
-    try:
-        session = fastf1.get_session(year, race_name, 'R')
-        session.load()
-        laps = session.laps
-        laps = laps.reset_index(drop=True)
-        filename = f"data/{year}_{race_name}_fastf1.csv"
-        laps.to_csv(filename, index=False)
-        print(f"✔ Saved FastF1 data for {race_name}")
-        return filename
-    except Exception as e:
-        print(f"⚠ Error fetching FastF1 for {race_name}: {e}")
-        return None
+    """Old single-race entry point, kept for existing notebooks and scripts."""
+    os.makedirs(CACHE_DIR, exist_ok=True)
+    fastf1.Cache.enable_cache(CACHE_DIR)
+    event = fastf1.get_event(year, race_name)
+    ok = fetch_race(year, int(event["RoundNumber"]), event["EventName"])
+    return race_paths(year, int(event["RoundNumber"]), event["EventName"])[0] if ok else None
