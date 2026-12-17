@@ -1,21 +1,20 @@
-"""Download race laps and results with FastF1.
+"""Download race results and lap timing with FastF1.
 
 Each completed race of a season is saved as CSV files:
 
-- data/results/{year}_{round:02d}_{slug}.csv  final classification (``session.results``)
-- data/laps/{year}_{round:02d}_{slug}.csv     one row per lap (``session.laps``)
+- data/results/{year}_{round:02d}_{slug}.csv  final classification
+- data/laps/{year}_{round:02d}_{slug}.csv     one row per lap
 
-Results come from the public Ergast-compatible API. Lap timing comes from Formula 1's
-live timing service, which now needs an F1 account: set F1_USERNAME and
-F1_PASSWORD to fetch laps. Without them only results are saved.
-
-Races whose results are already saved are skipped, so a rerun only fetches new rounds.
+Results come from the public Ergast-compatible API, a few requests per season. Lap timing
+comes from Formula 1's live timing service, which now needs an F1 account: set F1_USERNAME
+and F1_PASSWORD to fetch laps for races that don't have them yet. Without them only results
+are saved.
 """
 from __future__ import annotations
 
 import os
 import re
-from datetime import datetime, timezone
+import unicodedata
 
 import fastf1
 import pandas as pd
@@ -30,7 +29,8 @@ RESULT_COLUMNS = [
 
 
 def _slug(name: str) -> str:
-    return re.sub(r"[^a-z0-9]+", "_", name.lower()).strip("_")
+    ascii_name = unicodedata.normalize("NFKD", name).encode("ascii", "ignore").decode()
+    return re.sub(r"[^a-z0-9]+", "_", ascii_name.lower()).strip("_")
 
 
 def race_paths(year: int, round_number: int, event_name: str) -> tuple[str, str]:
@@ -38,58 +38,76 @@ def race_paths(year: int, round_number: int, event_name: str) -> tuple[str, str]
     return (os.path.join(DATA_DIR, "laps", stem), os.path.join(DATA_DIR, "results", stem))
 
 
-def completed_races(year: int, now: datetime | None = None) -> pd.DataFrame:
-    """Race weekends of ``year`` whose race date has passed."""
-    now = now or datetime.now(timezone.utc)
-    schedule = fastf1.get_event_schedule(year, include_testing=False)
-    race_dates = pd.to_datetime(schedule["Session5DateUtc"], utc=True)
-    done = schedule[(schedule["RoundNumber"] > 0) & (race_dates < now)]
-    return done[["RoundNumber", "EventName", "Country", "Location"]]
-
-
-def fetch_race(year: int, round_number: int, event_name: str, force: bool = False) -> bool:
-    laps_path, results_path = race_paths(year, round_number, event_name)
-    want_laps = bool(os.environ.get("F1_USERNAME")) and not os.path.exists(laps_path)
-    if not force and os.path.exists(results_path) and not want_laps:
-        print(f"• {year} R{round_number:02d} {event_name}: already saved")
-        return True
+def fetch_laps(year: int, round_number: int, event_name: str) -> bool:
+    """Save lap timing for one race. Needs F1_USERNAME and F1_PASSWORD."""
+    laps_path, _ = race_paths(year, round_number, event_name)
     try:
         session = fastf1.get_session(year, round_number, "R")
         session.load(laps=True, telemetry=False, weather=False, messages=True)
-    except Exception as exc:  # network errors, data not published yet
-        print(f"⚠ {year} R{round_number:02d} {event_name}: {exc}")
-        return False
-
-    results = session.results
-    if results is None or results.empty or results["Position"].isna().all():
-        print(f"⚠ {year} R{round_number:02d} {event_name}: no classification yet")
-        return False
-
-    os.makedirs(os.path.dirname(results_path), exist_ok=True)
-    try:
         laps = session.laps
-    except fastf1.exceptions.DataNotLoadedError:
-        laps = None
-    if laps is not None and not laps.empty:
-        os.makedirs(os.path.dirname(laps_path), exist_ok=True)
-        laps.reset_index(drop=True).to_csv(laps_path, index=False)
-    res = results[[c for c in RESULT_COLUMNS if c in results.columns]].copy()
-    res.insert(0, "EventName", event_name)
-    res.insert(0, "Round", round_number)
-    res.insert(0, "Year", year)
-    res.to_csv(results_path, index=False)
-    lap_note = f"{len(laps)} laps" if laps is not None and not laps.empty else "no lap timing"
-    print(f"✔ {year} R{round_number:02d} {event_name}: results, {lap_note}")
+    except Exception as exc:  # login refused, data not published, rate limit
+        print(f"⚠ {year} R{round_number:02d} {event_name}: no lap timing ({exc})")
+        return False
+    if laps is None or laps.empty:
+        print(f"⚠ {year} R{round_number:02d} {event_name}: no lap timing")
+        return False
+    os.makedirs(os.path.dirname(laps_path), exist_ok=True)
+    laps.reset_index(drop=True).to_csv(laps_path, index=False)
+    print(f"✔ {year} R{round_number:02d} {event_name}: {len(laps)} laps")
     return True
 
 
+def season_results(year: int) -> pd.DataFrame:
+    """Every race result of a season from the Ergast-compatible API, one row per driver."""
+    from fastf1.ergast import Ergast
+
+    ergast = Ergast(result_type="pandas", auto_cast=True)
+    frames, offset, total = [], 0, None
+    while total is None or offset < total:
+        resp = ergast.get_race_results(season=year, limit=100, offset=offset)
+        total = resp.total_results
+        for (_, race), content in zip(resp.description.iterrows(), resp.content):
+            frames.append(content.assign(Round=int(race["round"]), EventName=race["raceName"]))
+        offset += 100
+    if not frames:
+        return pd.DataFrame(columns=["Year", "Round", "EventName", *RESULT_COLUMNS])
+    df = pd.concat(frames, ignore_index=True)
+    out = pd.DataFrame({
+        "Year": year,
+        "Round": df["Round"],
+        "EventName": df["EventName"],
+        "DriverNumber": df["driverNumber"],
+        "Abbreviation": df["driverCode"],
+        "FullName": df["givenName"] + " " + df["familyName"],
+        "TeamName": df["constructorName"],
+        "Position": df["position"],
+        "ClassifiedPosition": df["positionText"],
+        "GridPosition": df["grid"],
+        "Status": df["status"],
+        "Points": df["points"],
+        "Laps": df["laps"],
+    })
+    return out.sort_values(["Round", "Position"]).reset_index(drop=True)
+
+
 def fetch_season(year: int, force: bool = False) -> int:
+    """Save results for every race of ``year`` that has them; laps too when F1 login is set."""
     os.makedirs(CACHE_DIR, exist_ok=True)
     fastf1.Cache.enable_cache(CACHE_DIR)
-    ok = 0
-    for _, ev in completed_races(year).iterrows():
-        ok += fetch_race(year, int(ev["RoundNumber"]), ev["EventName"], force=force)
-    return ok
+    results = season_results(year)
+    for (rnd, name), race in results.groupby(["Round", "EventName"], sort=True):
+        _, results_path = race_paths(year, int(rnd), name)
+        os.makedirs(os.path.dirname(results_path), exist_ok=True)
+        race.to_csv(results_path, index=False)
+    n_races = results["Round"].nunique()
+    print(f"✔ {year}: results for {n_races} races")
+
+    if os.environ.get("F1_USERNAME"):
+        for (rnd, name), _ in results.groupby(["Round", "EventName"], sort=True):
+            laps_path, _ = race_paths(year, int(rnd), name)
+            if force or not os.path.exists(laps_path):
+                fetch_laps(year, int(rnd), name)
+    return n_races
 
 
 def fetch_fastf1_race(year, race_name):
@@ -97,5 +115,5 @@ def fetch_fastf1_race(year, race_name):
     os.makedirs(CACHE_DIR, exist_ok=True)
     fastf1.Cache.enable_cache(CACHE_DIR)
     event = fastf1.get_event(year, race_name)
-    ok = fetch_race(year, int(event["RoundNumber"]), event["EventName"])
+    ok = fetch_laps(year, int(event["RoundNumber"]), event["EventName"])
     return race_paths(year, int(event["RoundNumber"]), event["EventName"])[0] if ok else None

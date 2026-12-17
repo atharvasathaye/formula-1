@@ -4,7 +4,7 @@ on:
   workflow_dispatch:
   push:  # temporary: first data pull on this branch
     branches: [code/dec17-refresh-model]
-    paths: [.github/workflows/refresh-data.yml]
+    paths: [.github/workflows/refresh-data.yml, src/**, main.py]
   schedule:
     - cron: "0 12 * * 2"  # Tuesdays, after race weekends
 
