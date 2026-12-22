@@ -1,82 +1,58 @@
-# Formula 1 Race Winner Predictor
+# Formula 1 Winner Model
 
-Machine learning pipeline that ingests real-time and historical Formula 1 data to predict race outcomes. The pipeline integrates the FastF1 and Ergast APIs to extract, clean, and merge driver telemetry and session data.
+Can information available before a race starts pick the winner better than simply backing the pole sitter? This repo pulls 2025 and 2026 race data, trains a walk-forward model, and scores it against that baseline.
 
----
+<!-- Visuals to add:
+     1. docs/images/app.png           - Streamlit app with a race selected
+     2. docs/images/calibration.png   - predicted win probability vs actual win rate
+-->
 
-## Features
+## Business problem
 
-- Data pipeline for Formula 1 race data ingestion via FastF1
-- Modular Python scripts for data extraction, preprocessing, and feature combination
-- Pipeline automation via central entry point
-- Streamlit web interface for model inference and results display
+A prediction is only useful if it beats the obvious rule. In F1 the obvious rule is "the driver on pole wins," so that is the bar.
 
----
+## Key findings
 
-## Repository Structure
+From [reports/model_eval.md](reports/model_eval.md), 42 races from the 2025 Miami Grand Prix to the 2026 Abu Dhabi Grand Prix, each predicted by a model trained only on earlier races:
 
+- The model's favourite won 64% of the time. The pole sitter also won 64%.
+- The model's favourite was the pole sitter in all 42 races, so with these two features it adds no information beyond grid position yet.
+- Mean log loss on the actual winner is 1.16.
+- Next step: add qualifying gap to pole and recent team pace, which are the obvious candidates for beating the grid-only rule.
+
+## Architecture and stack
+
+| Step | File | Tools |
+|---|---|---|
+| Fetch results (and lap timing if F1 credentials are set) | `main.py`, `src/fetch_fastf1.py` | FastF1 |
+| Build features: log of grid slot, driver points per race over the last five races | `src/features.py` | pandas, NumPy |
+| Train and evaluate walk-forward | `train_model.py`, `src/train_model.py` | scikit-learn |
+| Explore predictions | `app.py` | Streamlit, Altair |
+| Weekly refresh, tests and retrain every Tuesday | `.github/workflows/refresh-data.yml` | GitHub Actions |
+
+Data lives in `data/results/` (one CSV per race). `model.pkl` is the latest trained model.
+
+## Run it locally
+
+```bash
+git clone https://github.com/atharvasathaye/formula-1.git
+cd formula-1
+python -m venv venv
+source venv/bin/activate          # Windows: venv\Scripts\activate
+pip install -r requirements.txt
+
+python main.py                    # fetch 2025 and 2026 results; pass years to choose others
+python train_model.py             # retrain and rewrite reports/model_eval.md
+streamlit run app.py
+
+pip install pytest && pytest
 ```
-formula-1/
-├── data/               # results/ (one CSV per race) and laps/
-├── cache/              # FastF1 cache (git ignored)
-├── src/
-│   ├── fetch_fastf1.py
-│   ├── fetch_ergast.py
-│   └── combine_features.py
-├── main.py             # Pipeline execution script
-├── app.py              # Streamlit dashboard application
-├── train_model.py      # Model training and walk-forward evaluation
-├── model.pkl           # Serialized model artifact
-├── requirements.txt
-└── README.md
-```
 
----
-
-## Setup Instructions
-
-1. Clone the repository:
-   ```bash
-   git clone https://github.com/atharvasathaye/formula-1.git
-   cd formula-1
-   ```
-
-2. Create and activate a virtual environment:
-   ```bash
-   python -m venv venv
-   .\venv\Scripts\activate  # Windows
-   ```
-
-3. Install dependencies:
-   ```bash
-   pip install -r requirements.txt
-   ```
-
-4. Fetch race results for the 2025 and 2026 seasons (pass years to choose others):
-   ```bash
-   python main.py
-   ```
-   Lap timing comes from Formula 1's live timing service, which now needs an F1 account. Set `F1_USERNAME` and `F1_PASSWORD` to fetch laps too; without them only results are saved.
-
-5. Train the winner model and write its evaluation to `reports/model_eval.md`:
-   ```bash
-   python train_model.py
-   ```
-
-6. Start the dashboard:
-   ```bash
-   streamlit run app.py
-   ```
-
-The model predicts each race from information known before it starts (log of the grid slot, and the driver's points per race over their last five races), trained only on earlier races. Over 42 races of 2025 and 2026 its favourite won 64% of the time, the same as the pole sitter, with a mean log loss of 1.16 on the actual winner.
-
-A GitHub Actions workflow refreshes the data every Tuesday and commits any new races.
-
----
+Lap timing comes from Formula 1's live timing service, which needs an F1 account. Set `F1_USERNAME` and `F1_PASSWORD` to fetch laps; without them only results are saved.
 
 ## License
 
-This project is licensed under the MIT License.
+MIT
 
 ## Author
 
