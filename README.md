@@ -2,16 +2,9 @@
 
 Can information available before a race starts pick the winner better than simply backing the pole sitter? This repo pulls 2025 and 2026 race data, trains a walk-forward model, and scores it against that baseline.
 
-<!-- Visuals to add:
-     1. docs/images/app.png           - Streamlit app with a race selected
-     2. docs/images/calibration.png   - predicted win probability vs actual win rate
--->
-
-## Business problem
-
 A prediction is only useful if it beats the obvious rule. In F1 the obvious rule is "the driver on pole wins," so that is the bar.
 
-## Key findings
+## Result so far
 
 From [reports/model_eval.md](reports/model_eval.md), 42 races from the 2025 Miami Grand Prix to the 2026 Abu Dhabi Grand Prix, each predicted by a model trained only on earlier races:
 
@@ -20,7 +13,19 @@ From [reports/model_eval.md](reports/model_eval.md), 42 races from the 2025 Miam
 - Mean log loss on the actual winner is 1.16.
 - Next step: add qualifying gap to pole and recent team pace, which are the obvious candidates for beating the grid-only rule.
 
-## Architecture and stack
+## How it fits together
+
+```mermaid
+flowchart LR
+    ff[("FastF1")] --> main["main.py"] --> res["data/results/*.csv<br/>one file per race"]
+    res --> feat["src/features.py<br/>LogGrid, DriverForm"]
+    feat --> wf["walk-forward evaluation"] --> rep["reports/model_eval.md"]
+    feat --> fit["fit on all races"] --> pkl["model.pkl"]
+    feat --> app["app.py<br/>Streamlit, refits per race"]
+```
+
+The features, the evaluation and what the result means are written up in [docs/model.md](docs/model.md).
+
 
 | Step | File | Tools |
 |---|---|---|
@@ -32,7 +37,7 @@ From [reports/model_eval.md](reports/model_eval.md), 42 races from the 2025 Miam
 
 Data lives in `data/results/` (one CSV per race). `model.pkl` is the latest trained model.
 
-## Run it locally
+## Running it
 
 ```bash
 git clone https://github.com/atharvasathaye/formula-1.git
