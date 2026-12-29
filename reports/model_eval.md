@@ -48,6 +48,6 @@ Each race is predicted by a model trained only on the races before it (features:
 | 2026 | 18 | United States Grand Prix | ANT | ANT | ANT | 62% |
 | 2026 | 19 | Mexico City Grand Prix | VER | HAM | HAM | 4% |
 | 2026 | 20 | Brazilian Grand Prix | NOR | NOR | NOR | 57% |
-| 2026 | 21 | Las Vegas Grand Prix | VER | VER | VER | 75% |
+| 2026 | 21 | Las Vegas Grand Prix | VER | VER | VER | 76% |
 | 2026 | 22 | Qatar Grand Prix | ANT | RUS | RUS | 28% |
 | 2026 | 23 | Abu Dhabi Grand Prix | VER | HAD | HAD | 8% |
